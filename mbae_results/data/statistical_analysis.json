@@ -1,0 +1,170 @@
+{
+  "mae": {
+    "normality": {
+      "MBAE": {
+        "statistic": 0.9247065444969422,
+        "p_value": 0.003503398191014568,
+        "is_normal": false
+      },
+      "GP-UCB": {
+        "statistic": 0.9696649194525271,
+        "p_value": 0.22429407339464363,
+        "is_normal": true
+      },
+      "BALD": {
+        "statistic": 0.9702424109289872,
+        "p_value": 0.23675480300637375,
+        "is_normal": true
+      },
+      "MAML": {
+        "statistic": 0.5681859990141647,
+        "p_value": 6.752302938012007e-11,
+        "is_normal": false
+      },
+      "Transfer": {
+        "statistic": 0.7054550690795142,
+        "p_value": 1.0382034340108103e-08,
+        "is_normal": false
+      },
+      "Random": {
+        "statistic": 0.6272920507774871,
+        "p_value": 5.061607521483394e-10,
+        "is_normal": false
+      }
+    },
+    "levene": {
+      "statistic": 5.3577245910504,
+      "p_value": 9.900835458452114e-05,
+      "equal_variance": false
+    },
+    "test": {
+      "name": "Kruskal-Wallis",
+      "statistic": 220.1608345514951,
+      "p_value": 1.3725097091580519e-45,
+      "effect_size": 0.7318395733044051,
+      "effect_size_type": "epsilon_squared"
+    },
+    "confidence_intervals": {
+      "MBAE": {
+        "mean": 1.045202431888752,
+        "sem": 0.03693936155754411,
+        "ci_lower": 0.9728012832359656,
+        "ci_upper": 1.1176035805415385
+      },
+      "GP-UCB": {
+        "mean": 1.066472484262483,
+        "sem": 0.029981146618824665,
+        "ci_lower": 1.0077094368895867,
+        "ci_upper": 1.1252355316353795
+      },
+      "BALD": {
+        "mean": 1.1412049848258055,
+        "sem": 0.033337776843422345,
+        "ci_lower": 1.0758629422126977,
+        "ci_upper": 1.2065470274389132
+      },
+      "MAML": {
+        "mean": 2.698894868650831,
+        "sem": 0.23429472527110948,
+        "ci_lower": 2.239677207119456,
+        "ci_upper": 3.1581125301822057
+      },
+      "Transfer": {
+        "mean": 2.4772104826314463,
+        "sem": 0.14606317658382084,
+        "ci_lower": 2.1909266565271572,
+        "ci_upper": 2.7634943087357353
+      },
+      "Random": {
+        "mean": 2.558856178331298,
+        "sem": 0.19250539288840113,
+        "ci_lower": 2.181545608270032,
+        "ci_upper": 2.9361667483925644
+      }
+    }
+  },
+  "rmse": {
+    "normality": {
+      "MBAE": {
+        "statistic": 0.9477412724573264,
+        "p_value": 0.027573680411303446,
+        "is_normal": false
+      },
+      "GP-UCB": {
+        "statistic": 0.9728664463142345,
+        "p_value": 0.30156292946682733,
+        "is_normal": true
+      },
+      "BALD": {
+        "statistic": 0.9743764111449794,
+        "p_value": 0.3453884371543025,
+        "is_normal": true
+      },
+      "MAML": {
+        "statistic": 0.5828562809863146,
+        "p_value": 1.0930327305338513e-10,
+        "is_normal": false
+      },
+      "Transfer": {
+        "statistic": 0.7996424301240089,
+        "p_value": 8.60276347203351e-07,
+        "is_normal": false
+      },
+      "Random": {
+        "statistic": 0.716408260785709,
+        "p_value": 1.6503049108726947e-08,
+        "is_normal": false
+      }
+    },
+    "levene": {
+      "statistic": 2.504561371390599,
+      "p_value": 0.03058779286115576,
+      "equal_variance": false
+    },
+    "test": {
+      "name": "Kruskal-Wallis",
+      "statistic": 152.01342192691027,
+      "p_value": 4.976097137979631e-31,
+      "effect_size": 0.5000456528126199,
+      "effect_size_type": "epsilon_squared"
+    },
+    "confidence_intervals": {
+      "MBAE": {
+        "mean": 1.8715457193411895,
+        "sem": 0.06996917463100678,
+        "ci_lower": 1.7344061370644162,
+        "ci_upper": 2.008685301617963
+      },
+      "GP-UCB": {
+        "mean": 2.0015937430624424,
+        "sem": 0.07068048195200695,
+        "ci_lower": 1.8630599984365088,
+        "ci_upper": 2.140127487688376
+      },
+      "BALD": {
+        "mean": 2.1421231998930583,
+        "sem": 0.06931214631130972,
+        "ci_lower": 2.0062713931228915,
+        "ci_upper": 2.277975006663225
+      },
+      "MAML": {
+        "mean": 3.388883560580125,
+        "sem": 0.22463767308583857,
+        "ci_lower": 2.948593721331881,
+        "ci_upper": 3.8291733998283686
+      },
+      "Transfer": {
+        "mean": 3.227838155514273,
+        "sem": 0.1417652870041124,
+        "ci_lower": 2.949978192986213,
+        "ci_upper": 3.5056981180423334
+      },
+      "Random": {
+        "mean": 3.280470120806013,
+        "sem": 0.1885057565973831,
+        "ci_lower": 2.910998837875142,
+        "ci_upper": 3.649941403736884
+      }
+    }
+  }
+}

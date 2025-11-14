@@ -1,0 +1,51 @@
+{
+  "n_meta_iterations": 100,
+  "meta_convergence_tol": 0.0001,
+  "em_regularization": 1e-06,
+  "similarity_kernel_width": 0.5,
+  "similarity_metric": "euclidean",
+  "min_similarity_threshold": 0.01,
+  "voi_weights": [
+    0.4,
+    0.3,
+    0.3
+  ],
+  "convergence_threshold": 0.1,
+  "n_monte_carlo_samples": 200,
+  "gp_kernel_type": "matern",
+  "gp_kernel_lengthscale": 1.0,
+  "gp_kernel_nu": 2.5,
+  "gp_noise_level": 0.1,
+  "gp_alpha": 1e-10,
+  "gp_n_restarts": 10,
+  "gp_normalize_y": true,
+  "n_initial_samples": 5,
+  "max_iterations": 50,
+  "random_seed": 42,
+  "n_independent_runs": 30,
+  "problem_size_small": [
+    5,
+    10
+  ],
+  "problem_size_medium": [
+    8,
+    20
+  ],
+  "problem_size_large": [
+    15,
+    30
+  ],
+  "cost_mean": 5.0,
+  "cost_std": 2.0,
+  "cost_correlation": 0.7,
+  "feature_dim": 10,
+  "alpha_significance": 0.05,
+  "power_target": 0.8,
+  "effect_size_target": 0.5,
+  "verbose": true,
+  "save_intermediate": true,
+  "generate_all_plots": true,
+  "output_dir": "mbae_results",
+  "figure_format": "png",
+  "figure_dpi": 300
+}
