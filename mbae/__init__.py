@@ -9,6 +9,30 @@ Date: November 13, 2025
 License: MIT
 """
 
+__all__ = [
+    "MBAEConfig",
+    "ProductFamily",
+    "ObservationData",
+    "ExperimentResults",
+    "MetaPriorLearner",
+    "BayesianUpdater",
+    "ActiveExplorer",
+    "MBAE",
+    "UncertaintySampling",
+    "RandomSampling",
+    "BALD",
+    "MAML",
+    "TransferLearningOnly",
+    "ProblemGenerator",
+    "ExperimentRunner",
+    "VisualizationSuite",
+    "StatisticalAnalyzer",
+    "generate_latex_report",
+    "main",
+    "PLOTTING_AVAILABLE",
+    "STATS_AVAILABLE",
+]
+
 import numpy as np
 import pandas as pd
 from scipy.stats import (norm, multivariate_normal, shapiro, levene, f_oneway, 
@@ -2342,20 +2366,21 @@ class StatisticalAnalyzer:
 # MAIN EXECUTION
 # ============================================================================
 
-def main():
-    """Main execution function"""
-    
+def main(config: Optional[MBAEConfig] = None) -> None:
+    """Main execution function."""
+
     print("="*80)
     print("MBAE: Meta-Bayesian Active Explorer")
     print("Complete Implementation with 35+ Publication-Quality Figures")
     print("="*80)
-    
-    config = MBAEConfig(
-        n_independent_runs=30,
-        verbose=True,
-        output_dir=Path("mbae_results"),
-        generate_all_plots=PLOTTING_AVAILABLE
-    )
+
+    if config is None:
+        config = MBAEConfig(
+            n_independent_runs=30,
+            verbose=True,
+            output_dir=Path("mbae_results"),
+            generate_all_plots=PLOTTING_AVAILABLE
+        )
     
     print(f"\n✓ Configuration loaded")
     print(f"  Plotting: {PLOTTING_AVAILABLE}")
@@ -2382,7 +2407,7 @@ def main():
     print("\n✓ Statistical analysis completed")
     
     # Generate visualizations
-    if PLOTTING_AVAILABLE:
+    if config.generate_all_plots and PLOTTING_AVAILABLE:
         print("\n" + "="*80)
         print("GENERATING 35+ PUBLICATION-QUALITY FIGURES")
         print("="*80)
